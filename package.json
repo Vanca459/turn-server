@@ -1,0 +1,12 @@
+{
+  "name": "turn-server",
+  "version": "1.0.0",
+  "description": "TURN server for GIBI messenger",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "turn": "^0.3.0"
+  }
+}
